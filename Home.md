@@ -21,3 +21,4 @@ Welcome to the DealBreaker wiki!
 
 
 ###Non-functional Requirements
+* Verify unique user <sign up> 
