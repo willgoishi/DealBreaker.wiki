@@ -2,26 +2,31 @@ Welcome to the DealBreaker wiki!
 
 # Dealbreaker
 ## Functional Requirements (Front End)
-### Main Page
-***Functionalities
-* Profile Setup -- Add qualities and insert photo.
-* Set name and upload image. 
-* 
 
-###Secondary Page
+###Sign-Up/Registration Page 
+*Display App name and Logo
+* Enter an Email and Password
+
+###User's Profile Page
+***Functionalities
+* Profile Setup 
+  * Write a description, and good and bad qualities, and set attributes.
+  * Set name and upload profile image. 
+  * Set preferences such as sexual orient., age range, height, etc.
+
+###Browsing Page
 ***Functionalities
 * Set Preferences
 *
 
-###Third Page
+###Added Profile Page
 ***Functionalities
 * Browse Profiles
-* Swipe Buttons between profiles
-* Buttons to check for acceptance for bad qualities to receive the good qualities.
+* Swipe animation between profiles
+* Buttons to add another person 
+
 
 ![Front-End Image](http://i.imgur.com/yc4UmxU.jpg)
 
 ###Non-functional Requirements(Back end)
 * Verify unique user <sign up> 
-
-![Back-End Image](http://i.imgur.com/iWEA5WZ.jpg])
