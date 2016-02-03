@@ -1,6 +1,6 @@
-Welcome to the DealBreaker wiki!
+#Welcome to the Deal Breaker wiki!
 
-# Dealbreaker
+# Deal Breaker
 ## Functional Requirements (Front End)
 
 ###Sign-Up/Registration Page 
