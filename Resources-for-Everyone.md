@@ -6,4 +6,4 @@
 
 * **[Documentation for Android for Firebase](https://www.firebase.com/docs/android/)**
 
-* **[Amazon Guide for using S3 Storage in Android](http://docs.aws.amazon.com/mobile/sdkforandroid/developerguide/)
+* **[Amazon Guide for using S3 Storage in Android](http://docs.aws.amazon.com/mobile/sdkforandroid/developerguide/)**
