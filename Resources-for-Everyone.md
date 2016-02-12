@@ -2,4 +2,5 @@
 ## Feel Free to Share a Link and/or description of a resource you think will help us Create the Application:
 
 
-* **[A Parse guide on their API and how to work with their classes to make our app. Including User Interface, Registration Pages, etc. ](https://www.parse.com/docs/android/guide)**
+* **[A Firebase Lesson for Android, Free on Udacity ](https://www.udacity.com/course/firebase-essentials-for-android--ud009)**
+
