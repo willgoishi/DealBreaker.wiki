@@ -3,43 +3,46 @@
 # Deal Breaker
 ## Functional Requirements (Front End)
 
-###Sign-Up/Registration Page 
+###Login/Sign-Up/Registration Page 
 * Display App name and Logo
-* Enter an Email and Password
+* Enter an username, Email and Password to register
+* Enter username and password to login
 
 ###User's Profile Page
 **Functionalities**
 * Profile Setup 
-  * Write a description, and good and bad qualities, and set attributes such as age, height and sexual orientation.
-  * Age Verification
+  * Write a biography, and good and bad qualities, and set attributes such as sex, location, age, height and sexual orientation, location.
   * Set name and upload profile image. 
-  * Set preferences such as sexual orient., age range, height, etc.
+  * Set preferences such as sex, sexual orientation, age, height, and location.
   * Set Contact Info
   * Set Current Location
 * A settings button to 
-  * Update to any or all of the Profile Setup Options
   * Delete Profile
 
 ###Browsing Page
 **Functionalities**
 * View the user's Profile image and bad qualities description 
+* Request a Match 
 * View their Location(city,state,etc.), height, age, sexual orientation
-* Request a Match or Reject a Match
-* View Past Match's comments on the User's Profile you are viewing   
+* View Past Match's comments on the User's Profile you are viewing (may be stretch goal)   
 
 ###Added Profile Page
 **Functionalities**
 * View Both their good and bad qualities
-* Request a user's Contact Info
-* Add Comments - after a date, meeting, or contact info has been confirmed
+* Request a User's Contact Info
 * Remove from your Added Matches List
-* View Private Images (Possibly a Stretch Goal) 
+ 
 
 ![Front-End Image](http://i.imgur.com/yc4UmxU.jpg)
 
 ###Non-functional Requirements(Back end)
-* Matches must be of a corresponding sexual orientation (no failures)
-
-
+* Matches must be of a corresponding to requested user attributes(no failures)
+    1. sex of other user (user's sexual orientation) 
+    2. sexual orientation of other user
+    3. age range of user's ideal age
+    4. location the same as user's currently set location
 
 ### Stretch Goals
+* View Private Images (Stretch Goal)
+* Add Comments - (Stretch goal)
+* Messaging System between users
