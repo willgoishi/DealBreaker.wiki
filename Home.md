@@ -41,6 +41,7 @@
     2. sexual orientation of other user
     3. age range of user's ideal age
     4. location the same as user's currently set location
+* Information changes on the server appear dynamically accordingly
 
 ### Stretch Goals
 * View Private Images (Stretch Goal)
