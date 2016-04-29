@@ -4,7 +4,7 @@
 ## Functional Requirements (Front End)
 
 ###Login/Sign-Up/Registration Page 
-* Display App name and Logo
+* Display App name/Logo
 * Enter an username, Email and Password to register
 * Enter username and password to login
 
@@ -21,14 +21,14 @@
 
 ###Browsing Page
 **Functionalities**
-* View the user's Profile image and bad qualities description 
+* View the user's Profile image, biography, and bad qualities description 
 * Request a Match 
 * View their Location(city,state,etc.), height, age, sexual orientation
 * View Past Match's comments on the User's Profile you are viewing (may be stretch goal)   
 
 ###Added Profile Page
 **Functionalities**
-* View Both their good and bad qualities
+* View the user's image, biography, good and bad qualities
 * Request a User's Contact Info
 * Remove from your Added Matches List
  
@@ -44,6 +44,6 @@
 * Information changes on the server appear dynamically accordingly
 
 ### Stretch Goals
-* View Private Images (Stretch Goal)
+* View Private Images (Gallery) (Stretch Goal)
 * Add Comments - (Stretch goal)
 * Messaging System between users
