@@ -19,16 +19,18 @@
 * A settings button to 
   * Delete Profile
 
-###Browsing Page
+###Browsing/Pending Page
 **Functionalities**
 * View the user's Profile image, biography, and bad qualities description 
+* Good Qualities not available until confirmed
 * Request a Match 
 * View their Location(city,state,etc.), height, age, sexual orientation
 * View Past Match's comments on the User's Profile you are viewing (may be stretch goal)   
 
-###Added Profile Page
+###Confirmed Profile Page
 **Functionalities**
-* View the user's image, biography, good and bad qualities
+* View the user's image, biography, **good and bad qualities**
+* View their Location(city,state,etc.), height, age, sexual orientation
 * Request a User's Contact Info
 * Remove from your Added Matches List
  
