@@ -1,5 +1,11 @@
 #Welcome to the Deal Breaker wiki!
 
+_Icon_
+
+This is for a school project and is only a place holder icon for a school presentation, which is allowed per their legal doc, and artist's permission.
+  * http://iconbug.com/detail/icon/1838/bandaged-heart/
+  * http://iconbug.com/license/
+
 # Deal Breaker
 ## Functional Requirements (Front End)
 
