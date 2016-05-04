@@ -44,6 +44,7 @@
     3. age range of user's ideal age
     4. location the same as user's currently set location
 * Information changes on the server appear dynamically accordingly
+* Conforms to Observer Pattern
 
 ### Stretch Goals
 * View Private Images (Gallery) (Stretch Goal)
