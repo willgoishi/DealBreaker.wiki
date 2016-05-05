@@ -45,6 +45,7 @@
     4. location the same as user's currently set location
 * Information changes on the server appear dynamically accordingly
 * Conforms to Observer Pattern
+* Compatible with the latest Android OS API 23 Marshmallow
 
 ### Stretch Goals
 * View Private Images (Gallery) (Stretch Goal)
