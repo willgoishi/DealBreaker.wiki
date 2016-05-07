@@ -13,6 +13,18 @@ User Images: Linked directly to their account and cannot be overridden by other 
 
 Location: Get the location of a user using the phone’s GPS and account for cities in different states having the same name.
 
+Matches are determined by:
+* I. Location of the User
+* II. Sex of the User
+* III. Sexual Orientation of the User
+* IV. Age Range of the User
+
+Request a User and view that User’s profile along with the User’s pertinent information.
+
+Roaming or Pending Relationships, the User’s Good Qualities are unavailable to be seen by the requesting user and vice-versa.
+
+Confirmed Relationships may view all of the user’s information including their Good Qualities, as well as see their contact information.
+
 ###Login/Sign-Up/Registration Page 
 * Display App name/Logo
 * Enter an username, Email and Password to register
@@ -53,6 +65,9 @@ Location: Get the location of a user using the phone’s GPS and account for cit
     2. sexual orientation of other user
     3. age range of user's ideal age
     4. location the same as user's currently set location
+
+* Privacy: User’s accounts password protected, with unique emails and usernames required
+* Security: Hiding database URL by generating it in the Build.Config
 * Information changes on the server appear dynamically accordingly
 * Conforms to Observer Pattern
 * Compatible with the latest Android OS API 23 Marshmallow
