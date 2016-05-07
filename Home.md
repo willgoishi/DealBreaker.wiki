@@ -3,6 +3,16 @@
 # Deal Breaker
 ## Functional Requirements (Front End)
 
+Register/Login: Save a username, email, and password to register and enter username and password to login to the application
+
+User Info: Save the name, birthday, sex, sexual orientation, location, height
+
+Roaming Info: Set desired info: sex, sexual orientation, ideal age and height - height is not currently being used for roaming
+
+User Images: Linked directly to their account and cannot be overridden by other user’s images, stored on a separate server (Amazon S3).
+
+Location: Get the location of a user using the phone’s GPS and account for cities in different states having the same name.
+
 ###Login/Sign-Up/Registration Page 
 * Display App name/Logo
 * Enter an username, Email and Password to register
