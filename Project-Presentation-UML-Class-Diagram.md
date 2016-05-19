@@ -1,3 +1,8 @@
+# Class Diagram
+### Major Classes only
+
+See the submission for more details
+
 Generated from Code Iris:
 
-https://docs.google.com/presentation/d/1jWcjeTMTrTRLbRvJJpxK4pRvQBu-VS1cbaQtUeOrSCE/edit#slide=id.g13db7902cb_0_30
+![Class Diagram](http://i.imgur.com/6x37BTN.png)
