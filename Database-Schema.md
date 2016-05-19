@@ -12,5 +12,5 @@ Firebase uses a JSON database, the branches are:
 * Roaming: holds the user’s desired match information
 * Images: holds the profile picture of the user
 
-Picture of schema:
-https://docs.google.com/presentation/d/1jWcjeTMTrTRLbRvJJpxK4pRvQBu-VS1cbaQtUeOrSCE/edit#slide=id.g13db7902cb_0_36
+Picture of Schema (Slide 14):
+https://docs.google.com/presentation/d/1jWcjeTMTrTRLbRvJJpxK4pRvQBu-VS1cbaQtUeOrSCE/edit?usp=sharing
